@@ -33,7 +33,7 @@ Front-End, Back-End 모두 관심을 가지고 있으며 끊임없이 노력하�
 
 ### My Site <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f440/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f440/512.gif" alt="👀" width="20" height="20"></picture>
 
-[![gmail](https://skillicons.dev/icons?i=github)](https://hyungjinhan.github.io)
+[![gmail](https://skillicons.dev/icons?i=github)](https://hyungjinhan.com)
 [![linkedin](https://skillicons.dev/icons?i=vercel)](https://hyungjinhan.vercel.app/)
 
 ## < **Tech & Tools**&nbsp;&nbsp;<picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9be/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9be/512.gif" alt="🦾" width="25" height="25"></picture> />
